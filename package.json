@@ -24,6 +24,7 @@
     "dist"
   ],
   "scripts": {
+    "start": "npm run bundle -- --watch",
     "upload": "npm run bundle && surge .",
     "bundle": "esbuild --bundle src/ui.ts --outfile=bundle.js",
     "test": "tsc --noEmit && npm run mocha",
