@@ -103,3 +103,30 @@ export function countCharset(text: string): number {
 
   return possible_chars.size
 }
+
+let uuid_regex =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
+
+let uuid_v4_regex =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/
+
+let uuid_appearance_length = 36 // 32 hex chars with 4 hyphens
+
+export let uuid_actual_length = 32
+
+export function isUUID(text: string): boolean {
+  if (text.length !== uuid_appearance_length) {
+    return false
+  }
+  return uuid_regex.test(text.toLowerCase())
+}
+
+/**
+ * @example '6f4b1f1b-08fc-477b-97a5-93206ea1ceb7'
+ */
+export function isUUID_V4(text: string): boolean {
+  if (text.length !== uuid_appearance_length) {
+    return false
+  }
+  return uuid_v4_regex.test(text.toLowerCase())
+}
