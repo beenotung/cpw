@@ -6,6 +6,14 @@ Calculate the password entropy, difficulty level (number of alternative combinat
 
 Hosted on [cpw.surge.sh](https://cpw.surge.sh)
 
+## Features
+
+- Calculate password entropy (in bits)
+- Estimate difficulty (number of alternative combinations) and time to crack
+- Handles UUID v4 specially (122-bit keyspace)
+- TypeScript with full type definitions
+- Isomorphic package: works in Node.js and browsers
+
 ## Installation
 
 Despite the github repo and domain on surge.sh CDN of this project is `cpw`, the npm package is called `cpw.ts` because the namespace `cpw` is already taken by another developer for another purpose. It is a pity.
