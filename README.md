@@ -2,6 +2,8 @@
 
 Calculate the password entropy, difficulty level (number of alternative combinations), and estimate time needed to crack the password.
 
+[![npm Package Version](https://img.shields.io/npm/v/cpw.ts)](https://www.npmjs.com/package/cpw.ts)
+
 Hosted on [cpw.surge.sh](https://cpw.surge.sh)
 
 ## Installation
